@@ -1,4 +1,4 @@
-# Open-source tools that make unfamiliar work easier to enter
+# Bilingual, privacy-conscious tools for open-source work
 
 I build bilingual, privacy-conscious tools for understanding public projects, preparing contributor tasks, and reflecting locally. The projects favor evidence people can verify, clear limits, and useful browser experiences over popularity claims.
 
