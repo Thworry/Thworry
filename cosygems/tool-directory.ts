@@ -30,6 +30,7 @@ export type Tool = {
   steps: string[];
   caution: string;
   featured?: boolean;
+  addedAt?: string;
 };
 
 export const pricingLabels: Record<Pricing, string> = {
@@ -39,6 +40,265 @@ export const pricingLabels: Record<Pricing, string> = {
 };
 
 export const tools: Tool[] = [
+  {
+    slug: "fast", name: "FAST.com 网络测速", category: "daily", url: "https://fast.com/",
+    description: "打开就自动测量网络下载速度，适合排查家里 Wi-Fi 是否变慢。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["测速","网速","Wi-Fi"], addedAt: "2026-12-21",
+    use: "想判断在线视频卡顿或下载缓慢是否与网络速度有关时。",
+    steps: ["打开页面等待测速。","展开更多信息观察上传速度和延迟。","在另一个时间或网络位置重复测试。"],
+    caution: "测试会消耗流量，结果受设备、Wi-Fi 和测试时段影响。"
+  },
+  {
+    slug: "downtest", name: "Down for Everyone or Just Me", category: "daily", url: "https://downforeveryoneorjustme.com/",
+    description: "网站打不开时，检查其他人是否也遇到了同样的问题。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["打不开","网站故障","网络"], addedAt: "2026-12-21",
+    use: "网络正常但某一个网站突然打不开时，初步区分服务端和本地问题。",
+    steps: ["输入站点域名。","查看站点状态和故障报告。","结合其他网络或官方公告核实。"],
+    caution: "检测结果仅供参考，地区性故障、验证页面等可能影响判断。"
+  },
+  {
+    slug: "stopwatch", name: "Online Stopwatch 在线计时", category: "daily", url: "https://www.online-stopwatch.com/",
+    description: "提供倒计时、秒表和多种有趣的课堂计时器。", pricing: "freemium", account: "可直接使用", language: "多语言界面", tags: ["倒计时","秒表","番茄钟"], addedAt: "2026-12-21",
+    use: "做饭、学习、运动或组织家庭小游戏时设置一个可见的计时器。",
+    steps: ["选择倒计时或秒表。","设置时间并开始。","按需要暂停、重置或切换全屏。"],
+    caution: "网页切换后台或设备休眠可能影响提示，重要计时请使用可靠设备。"
+  },
+  {
+    slug: "cloudconvert", name: "CloudConvert 文件转换", category: "daily", url: "https://cloudconvert.com/",
+    description: "在线转换文档、图片、音频和视频等常见文件格式。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["格式转换","文件","音频"], addedAt: "2026-12-21",
+    use: "收到无法打开的文件，或需要把照片、音频换成兼容格式时。",
+    steps: ["选择原文件。","设置目标格式和可选参数。","转换后下载并检查结果。"],
+    caution: "免费额度与文件限制可能变化，机密文件优先使用可信的本地工具。"
+  },
+  {
+    slug: "youdao", name: "网易有道词典", category: "daily", url: "https://dict.youdao.com/",
+    description: "查询外语单词、释义和例句，也可以进行日常翻译。", pricing: "freemium", account: "按功能而定", language: "中文界面", tags: ["翻译","查词","英语"], addedAt: "2026-12-21",
+    use: "看外语说明书、旅行页面或学习英语单词时。",
+    steps: ["输入单词或短语。","浏览释义、例句与发音。","结合上下文确认最合适的翻译。"],
+    caution: "复杂合同、医疗等专业文本应由相应专业人士核对。"
+  },
+  {
+    slug: "earth-wind", name: "Earth 全球风场", category: "travel", url: "https://earth.nullschool.net/zh-cn/",
+    description: "把风、气温、降雨和洋流以动态地球可视化展示出来。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["地球","风场","天气地图"], addedAt: "2026-12-21",
+    use: "对天气现象好奇或想观察某地风场时，直观了解气象数据。",
+    steps: ["拖动地球寻找地区。","打开菜单选择大气或海洋数据。","切换时间和图层观察变化。"],
+    caution: "模式数据与天气实况存在误差，出行安全以当地官方预警为准。"
+  },
+  {
+    slug: "windy", name: "Windy 天气地图", category: "travel", url: "https://www.windy.com/",
+    description: "在地图上直观看到风、降雨、云层等气象预报图层。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["风","降雨","户外"], addedAt: "2026-12-21",
+    use: "规划旅行、骑行或户外活动前查看较大范围的天气走势。",
+    steps: ["搜索目的地。","切换关注的天气图层。","查看时间轴并结合官方预报。"],
+    caution: "部分高阶预报需要付费；极端天气请遵循当地气象部门预警。"
+  },
+  {
+    slug: "flightconnections", name: "FlightConnections 航线地图", category: "travel", url: "https://www.flightconnections.com/",
+    description: "在世界地图上查看机场之间的直飞和转机航线。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["航线","机场","直飞"], addedAt: "2026-12-21",
+    use: "安排出国旅行时，想知道附近机场能飞到哪里。",
+    steps: ["选择出发机场。","在地图查看可达目的地。","到航空公司官网核对实时班次和票价。"],
+    caution: "航线、时间表会变化，部分筛选功能需付费。"
+  },
+  {
+    slug: "atlasobscura", name: "Atlas Obscura 隐秘目的地", category: "travel", url: "https://www.atlasobscura.com/",
+    description: "发现世界各地鲜为人知的地标、奇特博物馆和特色旅行地点。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["旅行灵感","冷门景点","博物馆"], addedAt: "2026-12-21",
+    use: "旅行时想探索常规景点之外的独特地方。",
+    steps: ["搜索城市或地区。","阅读地点介绍和地图位置。","出发前核对开放时间与当地规定。"],
+    caution: "部分旅行活动收费，偏远地点应遵循实际通行及安全要求。"
+  },
+  {
+    slug: "wikivoyage", name: "维基导游", category: "travel", url: "https://zh.wikivoyage.org/",
+    description: "由社区撰写的中文旅行指南，覆盖目的地、交通与当地见闻。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["攻略","旅行指南","目的地"], addedAt: "2026-12-21",
+    use: "第一次去陌生城市，希望先掌握基本交通和旅行背景。",
+    steps: ["搜索城市或国家。","浏览到达、出行及景点栏目。","结合官方旅游信息补充核对。"],
+    caution: "社区内容可能过时，地区网络可用性也会不同。"
+  },
+  {
+    slug: "meishichina", name: "美食天下", category: "consumer", url: "https://www.meishichina.com/",
+    description: "通过食材和菜式寻找家常菜谱与分步料理教程。", pricing: "free", account: "按功能而定", language: "中文界面", tags: ["家常菜","菜谱","食材"], addedAt: "2026-12-21",
+    use: "冰箱里只有几种食材，不知道今天应该做什么时。",
+    steps: ["搜索手头的食材。","查看做法及用料。","按家中条件调整份量。"],
+    caution: "食谱来自不同作者，食品安全及过敏信息需自行核对。"
+  },
+  {
+    slug: "tasteatlas", name: "TasteAtlas 世界美食地图", category: "consumer", url: "https://www.tasteatlas.com/",
+    description: "按国家和地区发现当地传统菜肴及食材，适合寻找美食灵感。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["美食地图","旅行美食","地方菜"], addedAt: "2026-12-21",
+    use: "看世界美食、做一道陌生地方菜或旅行前了解当地饮食。",
+    steps: ["选择地区或搜索菜名。","查看菜品和饮食文化介绍。","结合当地来源寻找食谱或餐厅。"],
+    caution: "站内评价具有主观性，不能替代餐厅的当前信息。"
+  },
+  {
+    slug: "allrecipes", name: "Allrecipes 国际菜谱", category: "consumer", url: "https://www.allrecipes.com/",
+    description: "搜索各式家庭料理、甜点、食材教程及读者反馈。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["烘焙","菜谱","甜点"], addedAt: "2026-12-21",
+    use: "想尝试英文食谱、烤箱菜或国外家庭料理时。",
+    steps: ["输入食材或想做的菜。","查看份量、评论和操作步骤。","按当地计量单位换算。"],
+    caution: "注意食材替换、过敏及烹调安全，度量单位可能需要换算。"
+  },
+  {
+    slug: "openfoodfacts", name: "Open Food Facts 食品资料库", category: "consumer", url: "https://world.openfoodfacts.org/",
+    description: "按商品名或条码查找社区整理的包装食品成分及资料。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["食品","条码","配料"], addedAt: "2026-12-21",
+    use: "想进一步了解包装食品的成分，或比较不同商品的公开标签信息。",
+    steps: ["搜索商品名或条形码。","核对商品图片和销售地区。","对照手上包装的实际配料表。"],
+    caution: "资料由社区维护，可能不完整；过敏及营养决策请以包装和专业意见为准。"
+  },
+  {
+    slug: "panorama-palace", name: "全景故宫", category: "leisure", url: "https://pano.dpm.org.cn/", source: "https://img.dpm.org.cn/bottom/friend.html",
+    description: "通过实景全景影像在线游览故宫的院落和古建筑内部。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["故宫","云逛展","全景"], addedAt: "2026-12-21",
+    use: "休息时、旅行前或和家人一起了解故宫建筑。",
+    steps: ["进入全景页面。","选择想游览的区域。","拖动视角并切换相邻场景。"],
+    caution: "线上影像与现场开放区域可能不同，访问需要联网。"
+  },
+  {
+    slug: "google-arts", name: "Google Arts & Culture", category: "leisure", url: "https://artsandculture.google.com/",
+    description: "探索全球艺术品、数字展览与部分博物馆的线上参观体验。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["艺术","博物馆","云逛展"], addedAt: "2026-12-21",
+    use: "想在家欣赏高清艺术作品或了解世界文化。",
+    steps: ["选择艺术家、博物馆或主题。","打开藏品浏览图片与介绍。","尝试在线展览和互动项目。"],
+    caution: "地区可用性不同，藏品影像的再使用权利以页面说明为准。"
+  },
+  {
+    slug: "mynoise", name: "myNoise 环境声", category: "leisure", url: "https://mynoise.net/",
+    description: "把雨声、风声和自然环境声组合成适合休息或专注的背景音。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["白噪音","专注","雨声"], addedAt: "2026-12-21",
+    use: "读书、工作或放松时希望用柔和环境声陪伴。",
+    steps: ["选择喜欢的声音主题。","调节各层音量和整体音量。","将常用组合保存或再次打开。"],
+    caution: "部分内容面向支持者；控制音量，不把背景声当作医疗手段。"
+  },
+  {
+    slug: "radiooooo", name: "Radiooooo 音乐时光机", category: "leisure", url: "https://radiooooo.com/",
+    description: "选择地图上的国家与年代，探索不同时期的音乐。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["音乐","年代","全球广播"], addedAt: "2026-12-21",
+    use: "想听一些平时歌单里找不到的世界音乐。",
+    steps: ["打开地图。","选择想探索的国家和年代。","聆听并切换其他年代。"],
+    caution: "曲库、地区和免费播放限制以网站当前规则为准。"
+  },
+  {
+    slug: "explore-live", name: "Explore.org 动物直播", category: "leisure", url: "https://explore.org/livecams",
+    description: "观看自然保护区、鸟类及其他动物主题的网络直播。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["动物","直播","自然"], addedAt: "2026-12-21",
+    use: "和孩子观察动物，或休息时欣赏真实自然场景。",
+    steps: ["浏览当前直播列表。","选择感兴趣的动物或场景。","观察不同时间的活动。"],
+    caution: "直播会受当地时差和现场网络影响，部分摄像头可能离线。"
+  },
+  {
+    slug: "mapcrunch", name: "MapCrunch 随机街景", category: "leisure", url: "https://www.mapcrunch.com/",
+    description: "随机打开地球上的街景，从城市到乡间进行轻松的虚拟旅行。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["随机街景","漫游","地理"], addedAt: "2026-12-21",
+    use: "想在几分钟内看看世界各地真实的街道和景色。",
+    steps: ["点击随机探索。","拖动街景查看周围环境。","选择感兴趣的国家或继续切换。"],
+    caution: "依赖第三方街景服务，部分地区或图像可能不可用。"
+  },
+  {
+    slug: "jigsawplanet", name: "Jigsaw Planet 在线拼图", category: "leisure", url: "https://www.jigsawplanet.com/",
+    description: "提供各种主题和难度的网页拼图，适合轻松打发时间。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["拼图","小游戏","休闲"], addedAt: "2026-12-21",
+    use: "休息、陪孩子或家人一起玩一局拼图时。",
+    steps: ["选择拼图主题。","观察块数和难度。","拖动拼图片完成图案。"],
+    caution: "用户上传图片的质量与授权情况各异，自制拼图时请使用有权图片。"
+  },
+  {
+    slug: "stellarium", name: "Stellarium 在线星图", category: "leisure", url: "https://stellarium.com/sky/",
+    description: "在浏览器查看不同地点和时刻的星座、行星与月亮位置。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["星空","天文","星座"], addedAt: "2026-12-21",
+    use: "想知道今晚天空中可能看到什么天体，或和孩子认识星座。",
+    steps: ["设置所在地区。","选择日期和时刻。","探索星座、月亮与行星。"],
+    caution: "星图为天文计算结果，实际观测受天气、地形和光污染影响。"
+  },
+  {
+    slug: "dunhuang", name: "数字敦煌", category: "leisure", url: "https://www.e-dunhuang.com/",
+    description: "线上欣赏敦煌洞窟和壁画数字影像，探索石窟文化。", pricing: "free", account: "按功能而定", language: "中文界面", tags: ["敦煌","文化","云逛展"], addedAt: "2026-12-21",
+    use: "在家了解敦煌壁画、建筑和历史，寻找旅行及艺术灵感。",
+    steps: ["进入资源库。","选择洞窟、时期或作品。","查看图像及文物介绍。"],
+    caution: "图像授权条件因资源而异，公开展示和商用前请核对。"
+  },
+  {
+    slug: "virtualpiano", name: "Virtual Piano 在线钢琴", category: "leisure", url: "https://virtualpiano.net/",
+    description: "用电脑键盘或屏幕上的琴键弹奏，不必准备实体钢琴。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["钢琴","音乐","小游戏"], addedAt: "2026-12-21",
+    use: "没有乐器时尝试弹一小段旋律，或者体验基础音高。",
+    steps: ["打开在线钢琴。","用键盘或点击琴键发声。","选择简易乐谱练习。"],
+    caution: "部分乐谱和进阶功能需要会员，注意音量。"
+  },
+  {
+    slug: "lightpollution", name: "Light Pollution Map 光污染地图", category: "leisure", url: "https://www.lightpollutionmap.info/",
+    description: "在地图上比较夜间灯光亮度，发现可能适合看星星的区域。", pricing: "freemium", account: "可直接使用", language: "英文界面", tags: ["星空","光污染","观星"], addedAt: "2026-12-21",
+    use: "计划观星或好奇城市周围夜空亮度差异时。",
+    steps: ["在地图找到所在地。","选择夜间亮度数据图层。","比较周边区域并核对实际交通与天气。"],
+    caution: "地图数据具有误差和时间差，夜间出行注意当地实际道路与安全。"
+  },
+  {
+    slug: "justwatch", name: "JustWatch 影视平台查询", category: "leisure", url: "https://www.justwatch.com/",
+    description: "按支持的国家和地区查询电影剧集在哪些流媒体平台可观看。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["影视","追剧","片单"], addedAt: "2026-12-21",
+    use: "查询某部电影是否在你所在地区的正规流媒体平台上线。",
+    steps: ["选择适用国家或地区。","输入电影或剧名。","查看对应平台与当前观看方式。"],
+    caution: "覆盖地区有限，中国大陆服务可能不适用；观看价格以实际平台为准。"
+  },
+  {
+    slug: "nasa-apod", name: "NASA 每日天文图片", category: "leisure", url: "https://science.nasa.gov/apod/",
+    description: "每天发现天文摄影或宇宙图像，配有相关解释。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["宇宙","天文图片","科普"], addedAt: "2026-12-21",
+    use: "想用几分钟认识一个宇宙奇观，或和孩子进行天文探索。",
+    steps: ["打开当日图片。","查看图片主题和文字介绍。","沿档案浏览历史图片。"],
+    caution: "图片授权和署名要求因来源而异，下载转载前核对图片说明。"
+  },
+  {
+    slug: "science-museum", name: "中国数字科技馆", category: "learning", url: "https://www.cdstm.cn/",
+    description: "体验面向公众的数字科普内容、科学展览与教育活动。", pricing: "free", account: "按功能而定", language: "中文界面", tags: ["亲子科普","科技馆","科学"], addedAt: "2026-12-21",
+    use: "陪孩子探索科学问题或自己学习身边的科学知识。",
+    steps: ["从推荐或主题进入。","挑选感兴趣的科普内容。","浏览展览和互动资源。"],
+    caution: "部分活动有特定适龄范围，事实与知识以原始科普文章为准。"
+  },
+  {
+    slug: "phet", name: "PhET 互动科学实验", category: "learning", url: "https://phet.colorado.edu/zh_CN/",
+    description: "提供可以在浏览器里操作的物理、化学、数学等科学模拟实验。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["科学实验","物理","数学"], addedAt: "2026-12-21",
+    use: "学生或家长想通过动手操作理解抽象科学原理。",
+    steps: ["按学科选择模拟实验。","拖动控件观察变量。","尝试解释实验结果。"],
+    caution: "模拟模型有简化假设，实际实验请遵循专业指导。"
+  },
+  {
+    slug: "geogebra", name: "GeoGebra 数学互动工具", category: "learning", url: "https://www.geogebra.org/",
+    description: "用图形计算器、几何工具和公开教学材料探索数学。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["数学","几何","函数"], addedAt: "2026-12-21",
+    use: "学生想理解函数图像、几何关系或检查数学构造时。",
+    steps: ["选择绘图或几何工具。","输入表达式或绘制图形。","调整参数观察关系。"],
+    caution: "公开教学材料的质量和许可不一，计算应结合题目条件检查。"
+  },
+  {
+    slug: "ted", name: "TED 演讲", category: "learning", url: "https://www.ted.com/",
+    description: "观看关于科学、设计、社会和个人成长的主题演讲。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["演讲","英语","学习"], addedAt: "2026-12-21",
+    use: "希望拓展知识面、练习听力或寻找讨论主题时。",
+    steps: ["搜索感兴趣的主题。","选择演讲和可用字幕。","记录观点并查阅相关资料。"],
+    caution: "演讲观点属于讲者，重要事实与专业结论需进一步查证。"
+  },
+  {
+    slug: "duolingo", name: "Duolingo 多邻国", category: "learning", url: "https://www.duolingo.com/",
+    description: "通过短练习入门外语，逐渐积累词汇和基础表达。", pricing: "freemium", account: "通常需账号", language: "多语言界面", tags: ["外语","英语","日语"], addedAt: "2026-12-21",
+    use: "打算利用零碎时间开始学习一门语言。",
+    steps: ["选择目标语言。","创建账号或按页面提示开始。","坚持练习并结合实际阅读与交流。"],
+    caution: "部分功能需订阅，不同课程与地区的可用内容不同。"
+  },
+  {
+    slug: "wolfram", name: "WolframAlpha 计算问答", category: "learning", url: "https://www.wolframalpha.com/",
+    description: "输入数学、单位或科学计算问题，查看结构化的计算结果。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["计算器","数学","科学"], addedAt: "2026-12-21",
+    use: "遇到简单计算、方程或单位换算，希望对照结果时。",
+    steps: ["输入计算问题。","查看假设、单位和计算结果。","根据需要检查公式或步骤。"],
+    caution: "部分步骤与高级功能收费；结果依赖输入和数据来源，重要计算应复核。"
+  },
+  {
+    slug: "internet-archive", name: "Internet Archive 互联网档案馆", category: "learning", url: "https://archive.org/",
+    description: "浏览数字化的书籍、音频、影像和互联网历史档案。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["历史网页","档案","书籍"], addedAt: "2026-12-21",
+    use: "想寻找旧网站记录、历史文化资料或公共领域作品时。",
+    steps: ["输入主题、书名或网址。","选择对应媒介或日期。","查阅资料并检查来源。"],
+    caution: "部分借阅需要账户，存在地区限制；版权与访问权限以资源页面为准。"
+  },
+  {
+    slug: "tinypng", name: "TinyPNG 图片压缩", category: "design", url: "https://tinypng.com/",
+    description: "压缩常见图片格式，减少发邮件、发网页或上传照片的文件大小。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["图片压缩","照片","PNG"], addedAt: "2026-12-21",
+    use: "照片或截图太大不能上传时，方便快速缩小文件。",
+    steps: ["选择可上传的图片。","等待压缩并查看体积变化。","下载并对照画质。"],
+    caution: "有文件大小和免费额度限制；敏感照片使用本地工具处理。"
+  },
+  {
+    slug: "ezgif", name: "Ezgif 动图制作", category: "design", url: "https://ezgif.com/",
+    description: "用网页制作、裁剪、压缩 GIF，并处理部分图片或视频。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["GIF","动图","视频转GIF"], addedAt: "2026-12-21",
+    use: "想制作聊天表情、缩小动图或把一小段视频变成 GIF。",
+    steps: ["选择 GIF 制作或转换功能。","上传有权限的素材并调整参数。","预览并下载结果。"],
+    caution: "文件上传到第三方服务，私密内容优先采用本地工具。"
+  },
+  {
+    slug: "fontspace", name: "FontSpace 字体浏览", category: "design", url: "https://www.fontspace.com/",
+    description: "浏览适合海报、贺卡和个人设计的多种字体样式。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["字体","贺卡","设计素材"], addedAt: "2026-12-21",
+    use: "制作电子贺卡或海报时寻找有特色的文字样式。",
+    steps: ["按风格搜索字体。","预览自己的文字。","确认许可证后下载。"],
+    caution: "免费字体并不一定允许商用，必须逐个核对授权范围。"
+  },
   {
     slug: "weather-cn", name: "中国天气网", category: "daily", url: "https://www.weather.com.cn/",
     description: "查今天和未来几天的天气、温度、降雨及预警，出门前心里有数。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["天气", "降雨", "天气预报"], featured: true,
@@ -533,6 +793,10 @@ export const tools: Tool[] = [
 ];
 
 export const collections = [
+  {"slug":"web-troubleshooting","title":"网络卡顿、网站打不开怎么办？","subtitle":"测速、故障检测与实用计时","description":"用简单工具判断网速并检查常见网站是否正在发生服务故障。","tone":"blue","mark":"⌁","tools":["fast","downtest","stopwatch","cloudconvert","weather-cn"],"steps":["先在当前网络测量网速。","检查打不开的网站有无服务故障。","换一个网络或设备复核并查看官方公告。"]},
+  {"slug":"museum-at-home","title":"足不出户逛博物馆","subtitle":"故宫、敦煌、世界艺术与文化","description":"用一台电脑或手机欣赏建筑、壁画和不同文明的数字藏品。","tone":"peach","mark":"◈","tools":["panorama-palace","dunhuang","google-arts","science-museum","atlasobscura"],"steps":["选择一个喜欢的文化主题。","打开展馆或全景场景慢慢观看。","收藏有兴趣的藏品并了解来源。"]},
+  {"slug":"family-science","title":"和孩子一起探索科学","subtitle":"互动实验、宇宙、动物直播","description":"把抽象的科学知识变成可观看和可操作的体验。","tone":"mint","mark":"✦","tools":["science-museum","phet","geogebra","stellarium","nasa-apod","explore-live"],"steps":["挑一个感兴趣的科学问题。","一起观察或改变一个实验条件。","通过官方资源理解结果并讨论。"]},
+  {"slug":"world-from-home","title":"坐在家里看世界","subtitle":"随机街景、风场、音乐与美食","description":"从地球的自然现象、街道到各地人的生活与文化，用轻松方式探索世界。","tone":"lavender","mark":"◎","tools":["earth-wind","mapcrunch","radiooooo","tasteatlas","windowswap","radio-garden"],"steps":["选择风景、气象、音乐或美食。","探索一个陌生地区。","收藏想继续了解的地方。"]},
   {
     slug: "everyday-kit", title: "生活里总有用得上的网站", subtitle: "天气、快递、字典与小工具",
     description: "出门前查看天气，网购物流随时查，碰到生僻字或不熟悉的单位也可以直接解决。",
