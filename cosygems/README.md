@@ -1,24 +1,31 @@
 # CosyGems · 互联网宝藏网站导航
 
-[**进入 CosyGems**](https://www.cosygems.com/) · [精选网站](https://www.cosygems.com/#directory) · [专题合集](https://www.cosygems.com/collections)
+[**进入 CosyGems**](https://www.cosygems.com/) · [精选网站](https://www.cosygems.com/#directory) · [专题合集](https://www.cosygems.com/collections) · [推荐与纠错](https://www.cosygems.com/recommend)
 
-发现生活、学习、工作和休闲都用得上的网站。查快递、看天气、查历史价格、找菜谱、处理照片，或去世界各地听广播。每个网站都提供原站入口和中文使用介绍。
+**每天发现一个值得收藏的网站。** 查快递、测网速、找菜谱，寻找世界美食、浏览在线博物馆、听全球音乐或进行科学互动实验。每个网站提供原站入口和中文使用介绍。
 
-A curated directory of useful websites for everyday life, travel, shopping, leisure, study and work.
+A curated directory of useful websites for everyday life, travel, shopping, leisure, study and work. Discover a new gem every day or try a random recommendation.
 
-**65 个网站 · 10 个分类 · 8 个专题** | 目录更新于 2026-12-21
+**102 个网站 · 10 个分类 · 12 个专题** | 目录更新于 2026-12-21
+
+## 网站的发现方式
+
+- 每日宝藏与随机发现，带来不同的体验。
+- 根据任务、费用、账号及语言筛选网站。
+- 近期官网点击排行、最新收录和浏览器本地收藏。
+- [推荐或纠错](https://www.cosygems.com/recommend)，无需注册即可给编辑投稿。 
 
 ## 分类导航
 
-- [生活实用](#生活实用)（8）
-- [出行旅行](#出行旅行)（6）
-- [吃喝消费](#吃喝消费)（5）
-- [休闲探索](#休闲探索)（7）
+- [生活实用](#生活实用)（13）
+- [出行旅行](#出行旅行)（11）
+- [吃喝消费](#吃喝消费)（9）
+- [休闲探索](#休闲探索)（20）
 - [AI 助手](#AI 助手)（8）
 - [办公效率](#办公效率)（7）
-- [设计与素材](#设计与素材)（6）
+- [设计与素材](#设计与素材)（9）
 - [视频创作](#视频创作)（6）
-- [学习资源](#学习资源)（8）
+- [学习资源](#学习资源)（15）
 - [开发工具](#开发工具)（4）
 
 ## 网站目录
@@ -29,6 +36,11 @@ A curated directory of useful websites for everyday life, travel, shopping, leis
 
 | 网站 | 用途 | 费用 | 入口 |
 | --- | --- | --- | --- |
+| <img src="https://www.cosygems.com/tool-icons/fast.png" alt="" width="22" height="22"> [FAST.com 网络测速](https://www.cosygems.com/tools/fast) | 打开就自动测量网络下载速度，适合排查家里 Wi-Fi 是否变慢。 | 免费使用 | [官网](https://fast.com/) |
+| <img src="https://www.cosygems.com/tool-icons/downtest.png" alt="" width="22" height="22"> [Down for Everyone or Just Me](https://www.cosygems.com/tools/downtest) | 网站打不开时，检查其他人是否也遇到了同样的问题。 | 免费使用 | [官网](https://downforeveryoneorjustme.com/) |
+| <img src="https://www.cosygems.com/tool-icons/stopwatch.png" alt="" width="22" height="22"> [Online Stopwatch 在线计时](https://www.cosygems.com/tools/stopwatch) | 提供倒计时、秒表和多种有趣的课堂计时器。 | 免费入门 | [官网](https://www.online-stopwatch.com/) |
+| <img src="https://www.cosygems.com/tool-icons/cloudconvert.png" alt="" width="22" height="22"> [CloudConvert 文件转换](https://www.cosygems.com/tools/cloudconvert) | 在线转换文档、图片、音频和视频等常见文件格式。 | 免费入门 | [官网](https://cloudconvert.com/) |
+| <img src="https://www.cosygems.com/tool-icons/youdao.png" alt="" width="22" height="22"> [网易有道词典](https://www.cosygems.com/tools/youdao) | 查询外语单词、释义和例句，也可以进行日常翻译。 | 免费入门 | [官网](https://dict.youdao.com/) |
 | <img src="https://www.cosygems.com/tool-icons/weather-cn.png" alt="" width="22" height="22"> [中国天气网](https://www.cosygems.com/tools/weather-cn) | 查今天和未来几天的天气、温度、降雨及预警，出门前心里有数。 | 免费使用 | [官网](https://www.weather.com.cn/) |
 | <img src="https://www.cosygems.com/tool-icons/kuaidi100.png" alt="" width="22" height="22"> [快递100](https://www.cosygems.com/tools/kuaidi100) | 把包裹单号输入网页，集中查询不同快递公司的运输进度。 | 免费入门 | [官网](https://www.kuaidi100.com/) |
 | <img src="https://www.cosygems.com/tool-icons/gov-services.png" alt="" width="22" height="22"> [国家政务服务平台](https://www.cosygems.com/tools/gov-services) | 查找社保、医保、教育等全国及地方政务服务的官方入口。 | 免费使用 | [官网](https://gjzwfw.www.gov.cn/) |
@@ -44,6 +56,11 @@ A curated directory of useful websites for everyday life, travel, shopping, leis
 
 | 网站 | 用途 | 费用 | 入口 |
 | --- | --- | --- | --- |
+| <img src="https://www.cosygems.com/tool-icons/earth-wind.png" alt="" width="22" height="22"> [Earth 全球风场](https://www.cosygems.com/tools/earth-wind) | 把风、气温、降雨和洋流以动态地球可视化展示出来。 | 免费使用 | [官网](https://earth.nullschool.net/zh-cn/) |
+| <img src="https://www.cosygems.com/tool-icons/windy.png" alt="" width="22" height="22"> [Windy 天气地图](https://www.cosygems.com/tools/windy) | 在地图上直观看到风、降雨、云层等气象预报图层。 | 免费入门 | [官网](https://www.windy.com/) |
+| <img src="https://www.cosygems.com/tool-icons/flightconnections.png" alt="" width="22" height="22"> [FlightConnections 航线地图](https://www.cosygems.com/tools/flightconnections) | 在世界地图上查看机场之间的直飞和转机航线。 | 免费入门 | [官网](https://www.flightconnections.com/) |
+| <img src="https://www.cosygems.com/tool-icons/atlasobscura.png" alt="" width="22" height="22"> [Atlas Obscura 隐秘目的地](https://www.cosygems.com/tools/atlasobscura) | 发现世界各地鲜为人知的地标、奇特博物馆和特色旅行地点。 | 免费使用 | [官网](https://www.atlasobscura.com/) |
+| <img src="https://www.cosygems.com/tool-icons/wikivoyage.png" alt="" width="22" height="22"> [维基导游](https://www.cosygems.com/tools/wikivoyage) | 由社区撰写的中文旅行指南，覆盖目的地、交通与当地见闻。 | 免费使用 | [官网](https://zh.wikivoyage.org/) |
 | <img src="https://www.cosygems.com/tool-icons/railway12306.png" alt="" width="22" height="22"> [铁路12306](https://www.cosygems.com/tools/railway12306) | 查询火车时刻、车次、余票及铁路出行服务的官方入口。 | 免费使用 | [官网](https://www.12306.cn/) |
 | <img src="https://www.cosygems.com/tool-icons/amap.png" alt="" width="22" height="22"> [高德地图](https://www.cosygems.com/tools/amap) | 在地图上查地点、附近美食、公交、步行或开车路线。 | 免费使用 | [官网](https://www.amap.com/) |
 | <img src="https://www.cosygems.com/tool-icons/baidu-map.png" alt="" width="22" height="22"> [百度地图](https://www.cosygems.com/tools/baidu-map) | 查询地址、路线、公交地铁和周边设施的中文在线地图。 | 免费使用 | [官网](https://map.baidu.com/) |
@@ -57,6 +74,10 @@ A curated directory of useful websites for everyday life, travel, shopping, leis
 
 | 网站 | 用途 | 费用 | 入口 |
 | --- | --- | --- | --- |
+| <img src="https://www.cosygems.com/tool-icons/meishichina.png" alt="" width="22" height="22"> [美食天下](https://www.cosygems.com/tools/meishichina) | 通过食材和菜式寻找家常菜谱与分步料理教程。 | 免费使用 | [官网](https://www.meishichina.com/) |
+| <img src="https://www.cosygems.com/tool-icons/tasteatlas.png" alt="" width="22" height="22"> [TasteAtlas 世界美食地图](https://www.cosygems.com/tools/tasteatlas) | 按国家和地区发现当地传统菜肴及食材，适合寻找美食灵感。 | 免费使用 | [官网](https://www.tasteatlas.com/) |
+| <img src="https://www.cosygems.com/tool-icons/allrecipes.png" alt="" width="22" height="22"> [Allrecipes 国际菜谱](https://www.cosygems.com/tools/allrecipes) | 搜索各式家庭料理、甜点、食材教程及读者反馈。 | 免费使用 | [官网](https://www.allrecipes.com/) |
+| <img src="https://www.cosygems.com/tool-icons/openfoodfacts.png" alt="" width="22" height="22"> [Open Food Facts 食品资料库](https://www.cosygems.com/tools/openfoodfacts) | 按商品名或条码查找社区整理的包装食品成分及资料。 | 免费使用 | [官网](https://world.openfoodfacts.org/) |
 | <img src="https://www.cosygems.com/tool-icons/xiachufang.png" alt="" width="22" height="22"> [下厨房](https://www.cosygems.com/tools/xiachufang) | 从家里已有食材出发，查家常菜、快手菜和早餐的做法。 | 免费使用 | [官网](https://www.xiachufang.com/) |
 | <img src="https://www.cosygems.com/tool-icons/smzdm.png" alt="" width="22" height="22"> [什么值得买](https://www.cosygems.com/tools/smzdm) | 寻找购前经验、产品讨论和各类消费优惠信息。 | 免费使用 | [官网](https://www.smzdm.com/) |
 | <img src="https://www.cosygems.com/tool-icons/manmanbuy.png" alt="" width="22" height="22"> [慢慢买](https://www.cosygems.com/tools/manmanbuy) | 查商品的历史价格走势，购物前比较近期价格变化。 | 免费使用 | [官网](https://www.manmanbuy.com/) |
@@ -69,6 +90,19 @@ A curated directory of useful websites for everyday life, travel, shopping, leis
 
 | 网站 | 用途 | 费用 | 入口 |
 | --- | --- | --- | --- |
+| <img src="https://www.cosygems.com/tool-icons/panorama-palace.png" alt="" width="22" height="22"> [全景故宫](https://www.cosygems.com/tools/panorama-palace) | 通过实景全景影像在线游览故宫的院落和古建筑内部。 | 免费使用 | [官网](https://pano.dpm.org.cn/) |
+| <img src="https://www.cosygems.com/tool-icons/google-arts.png" alt="" width="22" height="22"> [Google Arts & Culture](https://www.cosygems.com/tools/google-arts) | 探索全球艺术品、数字展览与部分博物馆的线上参观体验。 | 免费使用 | [官网](https://artsandculture.google.com/) |
+| <img src="https://www.cosygems.com/tool-icons/mynoise.png" alt="" width="22" height="22"> [myNoise 环境声](https://www.cosygems.com/tools/mynoise) | 把雨声、风声和自然环境声组合成适合休息或专注的背景音。 | 免费入门 | [官网](https://mynoise.net/) |
+| <img src="https://www.cosygems.com/tool-icons/radiooooo.png" alt="" width="22" height="22"> [Radiooooo 音乐时光机](https://www.cosygems.com/tools/radiooooo) | 选择地图上的国家与年代，探索不同时期的音乐。 | 免费入门 | [官网](https://radiooooo.com/) |
+| <img src="https://www.cosygems.com/tool-icons/explore-live.png" alt="" width="22" height="22"> [Explore.org 动物直播](https://www.cosygems.com/tools/explore-live) | 观看自然保护区、鸟类及其他动物主题的网络直播。 | 免费使用 | [官网](https://explore.org/livecams) |
+| <img src="https://www.cosygems.com/tool-icons/mapcrunch.png" alt="" width="22" height="22"> [MapCrunch 随机街景](https://www.cosygems.com/tools/mapcrunch) | 随机打开地球上的街景，从城市到乡间进行轻松的虚拟旅行。 | 免费使用 | [官网](https://www.mapcrunch.com/) |
+| <img src="https://www.cosygems.com/tool-icons/jigsawplanet.png" alt="" width="22" height="22"> [Jigsaw Planet 在线拼图](https://www.cosygems.com/tools/jigsawplanet) | 提供各种主题和难度的网页拼图，适合轻松打发时间。 | 免费使用 | [官网](https://www.jigsawplanet.com/) |
+| <img src="https://www.cosygems.com/tool-icons/stellarium.png" alt="" width="22" height="22"> [Stellarium 在线星图](https://www.cosygems.com/tools/stellarium) | 在浏览器查看不同地点和时刻的星座、行星与月亮位置。 | 免费使用 | [官网](https://stellarium.com/sky/) |
+| <img src="https://www.cosygems.com/tool-icons/dunhuang.png" alt="" width="22" height="22"> [数字敦煌](https://www.cosygems.com/tools/dunhuang) | 线上欣赏敦煌洞窟和壁画数字影像，探索石窟文化。 | 免费使用 | [官网](https://www.e-dunhuang.com/) |
+| <img src="https://www.cosygems.com/tool-icons/virtualpiano.png" alt="" width="22" height="22"> [Virtual Piano 在线钢琴](https://www.cosygems.com/tools/virtualpiano) | 用电脑键盘或屏幕上的琴键弹奏，不必准备实体钢琴。 | 免费入门 | [官网](https://virtualpiano.net/) |
+| <img src="https://www.cosygems.com/tool-icons/lightpollution.png" alt="" width="22" height="22"> [Light Pollution Map 光污染地图](https://www.cosygems.com/tools/lightpollution) | 在地图上比较夜间灯光亮度，发现可能适合看星星的区域。 | 免费入门 | [官网](https://www.lightpollutionmap.info/) |
+| <img src="https://www.cosygems.com/tool-icons/justwatch.png" alt="" width="22" height="22"> [JustWatch 影视平台查询](https://www.cosygems.com/tools/justwatch) | 按支持的国家和地区查询电影剧集在哪些流媒体平台可观看。 | 免费入门 | [官网](https://www.justwatch.com/) |
+| <img src="https://www.cosygems.com/tool-icons/nasa-apod.png" alt="" width="22" height="22"> [NASA 每日天文图片](https://www.cosygems.com/tools/nasa-apod) | 每天发现天文摄影或宇宙图像，配有相关解释。 | 免费使用 | [官网](https://science.nasa.gov/apod/) |
 | <img src="https://www.cosygems.com/tool-icons/douban-movie.png" alt="" width="22" height="22"> [豆瓣电影](https://www.cosygems.com/tools/douban-movie) | 查电影电视剧信息、评分、短评和片单，解决不知道看什么的问题。 | 免费使用 | [官网](https://movie.douban.com/) |
 | <img src="https://www.cosygems.com/tool-icons/cctv.png" alt="" width="22" height="22"> [央视网节目官网](https://www.cosygems.com/tools/cctv) | 观看央视官方节目、纪录片、直播及点播内容，查节目播出信息。 | 免费使用 | [官网](https://tv.cctv.com/) |
 | <img src="https://www.cosygems.com/tool-icons/radio-garden.png" alt="" width="22" height="22"> [Radio Garden](https://www.cosygems.com/tools/radio-garden) | 旋转地球，点击城市中的广播电台，随时听听不同地方的声音。 | 免费入门 | [官网](https://radio.garden/) |
@@ -112,6 +146,9 @@ PDF、笔记、翻译与协作。
 
 | 网站 | 用途 | 费用 | 入口 |
 | --- | --- | --- | --- |
+| <img src="https://www.cosygems.com/tool-icons/tinypng.png" alt="" width="22" height="22"> [TinyPNG 图片压缩](https://www.cosygems.com/tools/tinypng) | 压缩常见图片格式，减少发邮件、发网页或上传照片的文件大小。 | 免费入门 | [官网](https://tinypng.com/) |
+| <img src="https://www.cosygems.com/tool-icons/ezgif.png" alt="" width="22" height="22"> [Ezgif 动图制作](https://www.cosygems.com/tools/ezgif) | 用网页制作、裁剪、压缩 GIF，并处理部分图片或视频。 | 免费使用 | [官网](https://ezgif.com/) |
+| <img src="https://www.cosygems.com/tool-icons/fontspace.png" alt="" width="22" height="22"> [FontSpace 字体浏览](https://www.cosygems.com/tools/fontspace) | 浏览适合海报、贺卡和个人设计的多种字体样式。 | 免费使用 | [官网](https://www.fontspace.com/) |
 | <img src="https://www.cosygems.com/tool-icons/canva.png" alt="" width="22" height="22"> [Canva](https://www.cosygems.com/tools/canva) | 借助设计模板制作海报、封面、演示文稿和社交媒体内容。 | 免费入门 | [官网](https://www.canva.com/) |
 | <img src="https://www.cosygems.com/tool-icons/photopea.png" alt="" width="22" height="22"> [Photopea](https://www.cosygems.com/tools/photopea) | 浏览器里的图层式图片编辑器，适合裁剪、抠图和编辑 PSD。 | 免费入门 | [官网](https://www.photopea.com/) |
 | <img src="https://www.cosygems.com/tool-icons/squoosh.png" alt="" width="22" height="22"> [Squoosh](https://www.cosygems.com/tools/squoosh) | 在线压缩图片并比较处理前后的质量和文件大小。 | 免费使用 | [官网](https://squoosh.app/) |
@@ -138,6 +175,13 @@ PDF、笔记、翻译与协作。
 
 | 网站 | 用途 | 费用 | 入口 |
 | --- | --- | --- | --- |
+| <img src="https://www.cosygems.com/tool-icons/science-museum.png" alt="" width="22" height="22"> [中国数字科技馆](https://www.cosygems.com/tools/science-museum) | 体验面向公众的数字科普内容、科学展览与教育活动。 | 免费使用 | [官网](https://www.cdstm.cn/) |
+| <img src="https://www.cosygems.com/tool-icons/phet.png" alt="" width="22" height="22"> [PhET 互动科学实验](https://www.cosygems.com/tools/phet) | 提供可以在浏览器里操作的物理、化学、数学等科学模拟实验。 | 免费使用 | [官网](https://phet.colorado.edu/zh_CN/) |
+| <img src="https://www.cosygems.com/tool-icons/geogebra.png" alt="" width="22" height="22"> [GeoGebra 数学互动工具](https://www.cosygems.com/tools/geogebra) | 用图形计算器、几何工具和公开教学材料探索数学。 | 免费使用 | [官网](https://www.geogebra.org/) |
+| <img src="https://www.cosygems.com/tool-icons/ted.png" alt="" width="22" height="22"> [TED 演讲](https://www.cosygems.com/tools/ted) | 观看关于科学、设计、社会和个人成长的主题演讲。 | 免费使用 | [官网](https://www.ted.com/) |
+| <img src="https://www.cosygems.com/tool-icons/duolingo.png" alt="" width="22" height="22"> [Duolingo 多邻国](https://www.cosygems.com/tools/duolingo) | 通过短练习入门外语，逐渐积累词汇和基础表达。 | 免费入门 | [官网](https://www.duolingo.com/) |
+| <img src="https://www.cosygems.com/tool-icons/wolfram.png" alt="" width="22" height="22"> [WolframAlpha 计算问答](https://www.cosygems.com/tools/wolfram) | 输入数学、单位或科学计算问题，查看结构化的计算结果。 | 免费入门 | [官网](https://www.wolframalpha.com/) |
+| <img src="https://www.cosygems.com/tool-icons/internet-archive.png" alt="" width="22" height="22"> [Internet Archive 互联网档案馆](https://www.cosygems.com/tools/internet-archive) | 浏览数字化的书籍、音频、影像和互联网历史档案。 | 免费使用 | [官网](https://archive.org/) |
 | <img src="https://www.cosygems.com/tool-icons/smartedu.png" alt="" width="22" height="22"> [国家智慧教育公共服务平台](https://www.cosygems.com/tools/smartedu) | 查找基础教育、职业教育、高等教育等不同阶段的公开学习资源。 | 免费使用 | [官网](https://www.smartedu.cn/) |
 | <img src="https://www.cosygems.com/tool-icons/shidian.png" alt="" width="22" height="22"> [识典古籍](https://www.cosygems.com/tools/shidian) | 在线检索和阅读数字化古籍，探索传统文化、历史文献和经典著作。 | 免费使用 | [官网](https://www.shidianguji.com/) |
 | <img src="https://www.cosygems.com/tool-icons/national-library.png" alt="" width="22" height="22"> [中国国家图书馆](https://www.cosygems.com/tools/national-library) | 查询馆藏目录、了解借阅服务，并发现图书、古籍和数字阅读资源。 | 免费使用 | [官网](https://www.nlc.cn/) |
@@ -160,6 +204,10 @@ PDF、笔记、翻译与协作。
 
 ## 精选专题
 
+- [网络卡顿、网站打不开怎么办？](https://www.cosygems.com/collections/web-troubleshooting) — 测速、故障检测与实用计时。
+- [足不出户逛博物馆](https://www.cosygems.com/collections/museum-at-home) — 故宫、敦煌、世界艺术与文化。
+- [和孩子一起探索科学](https://www.cosygems.com/collections/family-science) — 互动实验、宇宙、动物直播。
+- [坐在家里看世界](https://www.cosygems.com/collections/world-from-home) — 随机街景、风场、音乐与美食。
 - [生活里总有用得上的网站](https://www.cosygems.com/collections/everyday-kit) — 天气、快递、字典与小工具。
 - [周末出门前的旅行工具箱](https://www.cosygems.com/collections/weekend-trip) — 天气、车票、地图与路线。
 - [买东西前先查一查](https://www.cosygems.com/collections/smart-shopping) — 历史价格、消费经验与正规渠道。
@@ -171,8 +219,8 @@ PDF、笔记、翻译与协作。
 
 ## 推荐与反馈
 
-如果发现值得收录的网站、失效链接或信息变化，欢迎通过 [GitHub Issues](https://github.com/Thworry/Thworry/issues) 提交建议，并注明 CosyGems。也可以直接访问 [www.cosygems.com](https://www.cosygems.com/)。
+欢迎通过 [站内投稿](https://www.cosygems.com/recommend) 推荐网站、报告失效链接或信息变化，也可以使用 [GitHub Issues](https://github.com/Thworry/Thworry/issues)（请注明 CosyGems）。编辑核对后处理。
 
-[查看目录数据](./tool-directory.ts) · [图标及更多使用说明见网站](https://www.cosygems.com/about-directory)
+[查看目录数据](./tool-directory.ts) · [关于 CosyGems](https://www.cosygems.com/about-directory)
 
 网站的费用、账号要求和功能可能随时更新，以对应官网为准。品牌图标仅用于识别相应网站。
