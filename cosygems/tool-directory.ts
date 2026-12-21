@@ -31,6 +31,7 @@ export type Tool = {
   caution: string;
   featured?: boolean;
   addedAt?: string;
+  addedBatch?: number;
 };
 
 export const pricingLabels: Record<Pricing, string> = {
@@ -40,6 +41,342 @@ export const pricingLabels: Record<Pricing, string> = {
 };
 
 export const tools: Tool[] = [
+  {
+    slug: "worldtimebuddy", name: "World Time Buddy 时差表", category: "daily", url: "https://www.worldtimebuddy.com/",
+    description: "并排查看多个城市的时间，找出跨时区通话和会议的合适时间。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["时差","时间","会议"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "和在国外的亲友约电话或安排线上会议时。",
+    steps: ["添加自己所在城市。","添加对方所在城市。","沿时间轴查看双方方便的时段。"],
+    caution: "注意夏令时切换和当地日期，重要约定再次确认。"
+  },
+  {
+    slug: "calculatornet", name: "Calculator.net 计算器大全", category: "daily", url: "https://www.calculator.net/",
+    description: "集合日期、百分比、分数和多种常用计算器。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["计算器","百分比","日期"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "临时计算折扣、日期间隔或数学表达式时。",
+    steps: ["选择所需的计算器。","填入数值及单位。","核对输入并查看结果。"],
+    caution: "复杂财务、医疗或专业判断需要独立核对和相应专业意见。"
+  },
+  {
+    slug: "onlineocr", name: "OnlineOCR 图片转文字", category: "daily", url: "https://www.onlineocr.net/",
+    description: "识别扫描件或图片中的文字，方便整理成可编辑文本。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["文字识别","OCR","图片转文字"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "遇到需要录入旧文档、纸质资料或图片上的文字时。",
+    steps: ["上传允许处理的图片。","选择识别语言和输出格式。","逐项校对识别结果并保存。"],
+    caution: "识别可能有误，敏感证件或私密资料优先使用本地工具。"
+  },
+  {
+    slug: "pairdrop", name: "PairDrop 网页互传", category: "daily", url: "https://pairdrop.net/",
+    description: "通过浏览器在手机和电脑等设备之间发送文件。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["文件互传","手机传电脑","局域网"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "手机拍完照片，想快速传到附近的电脑时。",
+    steps: ["两台设备进入网站。","按页面提示识别并选择接收设备。","发送文件并在接收端确认。"],
+    caution: "在公共网络上仔细核对设备，避免发送给陌生人。"
+  },
+  {
+    slug: "swisstransfer", name: "SwissTransfer 大文件分享", category: "daily", url: "https://www.swisstransfer.com/",
+    description: "将较大的文件上传后通过分享链接发给收件人。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["大文件","文件分享","传输"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "邮件附件太大，需要分享非敏感文件时。",
+    steps: ["选择需要分享的文件。","查看有效期等设置。","复制分享链接并只交给预期收件人。"],
+    caution: "第三方存储有保留期限和使用规则，敏感文件应使用可信授权渠道。"
+  },
+  {
+    slug: "printfriendly", name: "PrintFriendly 网页打印", category: "daily", url: "https://www.printfriendly.com/",
+    description: "将网页整理成更方便打印或保存为 PDF 的版式。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["打印","网页转PDF","保存文章"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想离线阅读公开文章或打印食谱，减少无关页面内容时。",
+    steps: ["输入公开文章网址。","预览并按需要调整选项。","保存 PDF 或打印。"],
+    caution: "登录后页面和动态内容可能无法转换；遵守原文的使用权利。"
+  },
+  {
+    slug: "wheelofnames", name: "Wheel of Names 随机转盘", category: "daily", url: "https://wheelofnames.com/",
+    description: "输入名字或选项，转动网页转盘随机选出一个结果。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["随机抽签","转盘","选择困难"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "家庭活动、课堂分组或决定周末吃什么时。",
+    steps: ["填入若干选项。","检查是否有重复项。","点击转盘查看随机结果。"],
+    caution: "适合轻量娱乐场景，正式抽奖应依据相应规则并可核验。"
+  },
+  {
+    slug: "voicerecorder", name: "Online Voice Recorder", category: "daily", url: "https://online-voice-recorder.com/",
+    description: "用浏览器麦克风录制语音，并按需裁剪和下载。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["在线录音","语音","音频"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "录制口头笔记、练习外语或准备简短音频时。",
+    steps: ["允许浏览器使用麦克风。","开始录音并在合适时停止。","试听、裁剪和下载。"],
+    caution: "尊重被录音者意愿，私密音频适合使用可信本地录音工具。"
+  },
+  {
+    slug: "hanziwu", name: "汉字屋 笔顺查询", category: "daily", url: "https://www.hanziwu.com/",
+    description: "查看汉字逐笔书写动画，也能尝试手写查字。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["笔顺","手写查字","汉字"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "孩子写字、学习汉语或遇到不认识的生僻字时。",
+    steps: ["输入汉字或尝试手写输入。","查看笔画顺序演示。","跟着逐笔练习。"],
+    caution: "手写识别和个别字形可能存在差异，以规范字典为参考。"
+  },
+  {
+    slug: "hivejoint", name: "蜂巢帮 汉字工具集", category: "daily", url: "https://www.hivejoint.com/",
+    description: "为文字加拼音、查询多音字、组词和成语等中文知识。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["拼音","成语","组词"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "帮助孩子预习课文或检查汉字读音时。",
+    steps: ["选择所需的拼音或组词工具。","输入汉字或文字。","核对多音字语境后使用结果。"],
+    caution: "自动注音可能无法准确判断所有特定语境。"
+  },
+  {
+    slug: "aerolopa", name: "AeroLOPA 飞机座位图", category: "travel", url: "https://www.aerolopa.com/",
+    description: "参考不同航空公司和机型的客舱布局及座位分布。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["飞机座位","选座","航班"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "购票选座前，想了解窗户、过道和机舱布局时。",
+    steps: ["选择航空公司。","找到具体机型与布局版本。","对照实际订票页面选座。"],
+    caution: "航班机型和布局可能临时更换，以航空公司实际安排为准。"
+  },
+  {
+    slug: "seat61", name: "The Man in Seat 61", category: "travel", url: "https://www.seat61.com/",
+    description: "提供许多国家的火车旅行经验、路线及买票指引。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["国际铁路","火车旅行","路线"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "打算在海外体验火车旅行，或比较不同铁路出行路线时。",
+    steps: ["选择旅行国家或线路。","阅读相关路线和购票说明。","通过铁路官方渠道核对时刻票价。"],
+    caution: "指南更新时间与各地交通条件不同，出发前确认最新规定。"
+  },
+  {
+    slug: "openrailwaymap", name: "OpenRailwayMap 铁路地图", category: "travel", url: "https://www.openrailwaymap.org/",
+    description: "用地图探索各地公开铁路轨道与线路信息。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["铁路地图","轨道","火车"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "对铁路网络好奇或想了解城市附近有哪些铁路线时。",
+    steps: ["找到感兴趣的城市。","切换铁路地图图层。","缩放查看线路分布。"],
+    caution: "社区地图可能不完整或过时，不作实际乘车或通行依据。"
+  },
+  {
+    slug: "earthcam", name: "EarthCam 世界实时摄像头", category: "travel", url: "https://www.earthcam.com/",
+    description: "浏览部分世界城市、景点和风景的公开网络摄像头。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["直播","旅行风景","城市"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想看看远方城市此刻的街景，或了解景点当前氛围时。",
+    steps: ["搜索目的地。","打开可用摄像头。","关注当地时区及摄像头更新时间。"],
+    caution: "网络摄像头可能离线、延时或有地区限制。"
+  },
+  {
+    slug: "zoom-earth", name: "Zoom Earth 卫星天气图", category: "travel", url: "https://zoom.earth/",
+    description: "查看卫星云图以及降雨、风和天气系统地图。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["卫星云图","天气","台风"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "旅行前观察大范围云雨变化或学习天气现象时。",
+    steps: ["找到需要关注的地区。","切换云图和气象图层。","查看时间轴及对应数据说明。"],
+    caution: "地图信息仅供参考，出行安全遵循当地官方预警和应急指引。"
+  },
+  {
+    slug: "budgetbytes", name: "Budget Bytes 家常省钱食谱", category: "consumer", url: "https://www.budgetbytes.com/",
+    description: "按食材和份量寻找面向日常做饭的经济食谱。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["省钱","食谱","家常菜"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "希望控制做饭预算又想尝试不同菜式时。",
+    steps: ["选择手边食材或菜式。","阅读份量、步骤和成本说明。","按照本地食材价格调整。"],
+    caution: "网站的标价不能直接套用到其他地区，注意食品安全。"
+  },
+  {
+    slug: "happycow", name: "HappyCow 素食餐厅地图", category: "consumer", url: "https://www.happycow.net/",
+    description: "搜索不同城市的素食及对素食者友好的餐厅。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["素食","餐厅","旅行美食"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "旅行或聚餐时需要寻找适合素食饮食选择的地点。",
+    steps: ["输入目的地或城市。","按饮食偏好查看餐馆。","核对营业信息和实际菜单。"],
+    caution: "覆盖范围及评价会变化，有过敏需要直接向餐厅核实。"
+  },
+  {
+    slug: "openrice", name: "OpenRice 开饭喇", category: "consumer", url: "https://www.openrice.com/zh/hongkong",
+    description: "查香港及部分其他地区的餐厅、菜单与用餐评价。", pricing: "free", account: "按功能而定", language: "中文界面", tags: ["香港","餐厅","美食"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "计划香港之旅或在当地寻找适合聚餐的餐厅时。",
+    steps: ["选择地区或商圈。","浏览菜式、照片和评价。","到店前确认营业和预订信息。"],
+    caution: "餐厅套餐、价格和营业状态可能变化，以商家实际说明为准。"
+  },
+  {
+    slug: "justtherecipe", name: "Just the Recipe 菜谱整理", category: "consumer", url: "https://www.justtherecipe.com/",
+    description: "从支持的菜谱网页中提取食材与步骤，方便做饭时集中阅读。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["菜谱","食材","阅读"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "打开食谱后希望快速找到实际用料与烹饪步骤时。",
+    steps: ["复制公开菜谱链接。","粘贴到整理页面。","对照原文核对食材和步骤。"],
+    caution: "部分链接可能无法解析，使用及保存内容应尊重原作者权益。"
+  },
+  {
+    slug: "weavesilk", name: "Silk 对称光绘", category: "leisure", url: "https://weavesilk.com/",
+    description: "通过鼠标拖动画出对称的发光线条和生成艺术图案。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["创意绘画","艺术","放松"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想在几分钟内体验轻松的数字绘画时。",
+    steps: ["打开空白画布。","拖动鼠标绘制线条。","调整颜色和对称方式或保存。"],
+    caution: "网站主题和运行效果依设备、浏览器而不同。"
+  },
+  {
+    slug: "quickdraw", name: "Quick, Draw! 涂鸦猜猜", category: "leisure", url: "https://quickdraw.withgoogle.com/",
+    description: "为给定词语快速画简笔画，让机器尝试猜出你画的东西。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["涂鸦","绘画游戏","亲子"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "朋友或亲子休息时玩几轮限时涂鸦。",
+    steps: ["开始绘画挑战。","按提示画出物体。","查看机器识别和其他绘画示例。"],
+    caution: "地区可用性可能不同，留意服务对用户绘画样本的使用说明。"
+  },
+  {
+    slug: "worldguessr", name: "WorldGuessr 街景猜地", category: "leisure", url: "https://www.worldguessr.com/",
+    description: "通过陌生街景的道路、建筑和标志来猜测自己位于哪里。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["地理游戏","猜地点","街景"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "喜欢地图和旅行，想和朋友比拼地理观察能力时。",
+    steps: ["开始一局街景挑战。","观察地貌、文字和路牌。","在地图上选择猜测的位置。"],
+    caution: "部分玩法依赖第三方街景、账号或网络可用性。"
+  },
+  {
+    slug: "true-size", name: "The True Size 国家面积比较", category: "leisure", url: "https://thetruesize.com/",
+    description: "把国家轮廓拖动到不同纬度，直观感受世界地图投影造成的比例差异。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["地图","地理","国家面积"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "和孩子聊世界地理，或好奇不同国家的真实相对大小时。",
+    steps: ["搜索一个国家。","把高亮轮廓拖到另一处。","比较接近同一纬度时的大小。"],
+    caution: "轮廓是学习地图投影的可视化示意，边界和数据请参考权威地图。"
+  },
+  {
+    slug: "pointerpointer", name: "Pointer Pointer 鼠标指向实验", category: "leisure", url: "https://pointerpointer.com/",
+    description: "把鼠标停在哪里，网站就尝试展示一张人物手指指向该处的趣味照片。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["趣味网站","互动","惊喜"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想体验一个轻松古怪的互联网创意时。",
+    steps: ["进入页面。","移动鼠标后停住几秒。","改变位置观察新照片。"],
+    caution: "图片来自站点自身集合，加载可能因设备或网络而变化。"
+  },
+  {
+    slug: "incredibox", name: "Incredibox 音乐混音", category: "leisure", url: "https://www.incredibox.com/",
+    description: "拖动不同声音配件组合节奏、人声和旋律，试着创作一段混音。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["音乐创作","节奏","小游戏"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "没有乐理背景也想感受音乐编排和节奏搭配时。",
+    steps: ["进入可用在线体验。","将音效拖给角色。","切换组合并聆听效果。"],
+    caution: "完整版本和部分模式可能需要购买，留意作品发布的许可条件。"
+  },
+  {
+    slug: "chrome-music-lab", name: "Chrome Music Lab 音乐实验室", category: "leisure", url: "https://musiclab.chromeexperiments.com/",
+    description: "通过可操作的小实验体验节奏、音高和旋律的关系。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["音乐实验","亲子","旋律"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "带孩子用直观方式感受音乐，或者自己试着做小曲子时。",
+    steps: ["从实验中挑选一种。","点击不同形状或格子。","观察声音和画面如何变化。"],
+    caution: "依赖浏览器音频功能，地区网络可用性可能不同。"
+  },
+  {
+    slug: "lichess", name: "Lichess 在线国际象棋", category: "leisure", url: "https://lichess.org/",
+    description: "在浏览器玩国际象棋、练习残局和学习棋谱。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["国际象棋","棋类","休闲"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想学棋、练习战术或和其他棋友对弈时。",
+    steps: ["进入练习或对弈页面。","选择棋局和时间设置。","对弈后查看棋谱复盘。"],
+    caution: "部分社区功能和排名需要账号，遵守公平竞赛规则。"
+  },
+  {
+    slug: "met-collection", name: "大都会艺术博物馆馆藏", category: "leisure", url: "https://www.metmuseum.org/art/collection",
+    description: "在线探索纽约大都会艺术博物馆的馆藏图像与作品说明。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["博物馆","艺术","在线馆藏"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "希望在家欣赏绘画、雕塑和来自不同文明的历史文物时。",
+    steps: ["搜索艺术家、时期或藏品。","打开作品详情。","查看年代、材质和图像授权。"],
+    caution: "开放获取和其他作品的使用许可不同，转载前核对详情。"
+  },
+  {
+    slug: "shanghai-museum", name: "上海博物馆", category: "leisure", url: "https://www.shanghaimuseum.net/",
+    description: "通过博物馆官网了解展览、藏品与数字文化资源。", pricing: "free", account: "按功能而定", language: "中文界面", tags: ["博物馆","古代艺术","云逛展"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想了解上海博物馆的古代艺术馆藏，或安排参观时。",
+    steps: ["浏览展览和馆藏栏目。","查看感兴趣的数字内容。","现场参观前确认开放及预约信息。"],
+    caution: "部分线下活动、数字体验或预约需要独立操作，遵循官网说明。"
+  },
+  {
+    slug: "thisissand", name: "Thisissand 数字沙画", category: "leisure", url: "https://thisissand.com/",
+    description: "用彩色虚拟沙粒堆出层层叠叠的图案，体验数字沙画。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["沙画","创意","放松"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "休息时想做一些不需要绘画基础的慢节奏创作。",
+    steps: ["进入画布。","选择沙粒颜色并倾倒。","通过层叠变化形成图案。"],
+    caution: "网页可能提示使用应用或付费功能，以当前页面为准。"
+  },
+  {
+    slug: "ethnic-museum", name: "中国民族博物馆", category: "leisure", url: "https://www.cnmuseum.com/",
+    description: "查看民族文化展览、馆藏与数字专题，探索不同地域的传统文化。", pricing: "free", account: "可直接使用", language: "中文界面", tags: ["民族文化","展览","非遗"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "了解服饰、工艺、音乐等文化资源或寻找亲子文化内容时。",
+    steps: ["进入展览或藏品栏目。","选择感兴趣的文化主题。","打开官方线上展览与图文说明。"],
+    caution: "线上展示与线下开放安排不同，参观以馆方公告为准。"
+  },
+  {
+    slug: "mit-ocw", name: "MIT OpenCourseWare", category: "learning", url: "https://ocw.mit.edu/",
+    description: "浏览麻省理工学院发布的开放课程材料，自主选择学习内容。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["公开课","大学课程","自学"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想系统了解一门学科的课程大纲、讲义和练习时。",
+    steps: ["按学科搜索课程。","选择章节与学习材料。","结合教材和练习自主学习。"],
+    caution: "课程材料可能来自不同年份；开放学习材料通常不等于获得学位或证书。"
+  },
+  {
+    slug: "openlearn", name: "OpenLearn 免费学习", category: "learning", url: "https://www.open.edu/openlearn/",
+    description: "英国开放大学提供的各类开放学习资料及短课程。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["免费课程","自学","开放大学"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "利用业余时间了解自然、艺术、社会、技能等感兴趣的主题。",
+    steps: ["按主题浏览课程。","查看学习目标和预计时长。","阅读课程并完成相关活动。"],
+    caution: "部分记录或证明相关功能可能要求账号，具体条件看课程页面。"
+  },
+  {
+    slug: "classcentral", name: "Class Central 课程搜索", category: "learning", url: "https://www.classcentral.com/",
+    description: "从不同平台发现公开课、课程介绍和学习者评价。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["公开课","找课程","自学"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想学习某个主题却不清楚哪个课程或平台合适时。",
+    steps: ["搜索所学主题。","比较课程结构和评价。","到提供课程的平台核对费用和报名条件。"],
+    caution: "课程实际价格、免费听课额度及证书规则以开课平台为准。"
+  },
+  {
+    slug: "ourworldindata", name: "Our World in Data 世界数据", category: "learning", url: "https://ourworldindata.org/",
+    description: "用清晰的图表探索人口、能源、环境和社会变化等公开数据。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["数据图表","世界变化","科普"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想直观看世界变化趋势，或理解日常新闻中的数字时。",
+    steps: ["选择感兴趣的主题。","浏览对应图表并比较地区。","检查原始来源、年份和统计口径。"],
+    caution: "不同统计定义与时间跨度不能简单直接比较，引用注明数据来源。"
+  },
+  {
+    slug: "gapminder", name: "Gapminder 世界趋势可视化", category: "learning", url: "https://www.gapminder.org/",
+    description: "通过互动图表和问答，探索不同国家的生活发展趋势。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["数据可视化","地理","世界知识"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "和家人讨论不同国家几十年来如何变化时。",
+    steps: ["打开互动工具或测验。","选择国家与观察指标。","拖动时间轴并核对数据来源。"],
+    caution: "可视化依赖统计模型和数据定义，不能代表每个人的实际处境。"
+  },
+  {
+    slug: "natgeo-kids", name: "National Geographic Kids", category: "learning", url: "https://kids.nationalgeographic.com/",
+    description: "通过动物、科学、地理主题的图片和文章进行亲子知识探索。", pricing: "free", account: "按功能而定", language: "英文界面", tags: ["动物","亲子科普","自然"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "陪孩子认识动物、自然地理，也能练习简单英语阅读时。",
+    steps: ["挑选动物或科学主题。","阅读图文并讨论感兴趣的问题。","按需要继续查询更详细资料。"],
+    caution: "部分内容或服务存在地区限制，年龄较小的孩子由家长陪同。"
+  },
+  {
+    slug: "monkeytype", name: "Monkeytype 打字练习", category: "learning", url: "https://monkeytype.com/",
+    description: "以简洁的网页测试并练习键盘打字速度与准确率。", pricing: "free", account: "按功能而定", language: "多语言界面", tags: ["打字","练习","键盘"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "希望改善电脑打字熟练度或观察自己的练习进度时。",
+    steps: ["选择时长和语言。","跟随提示输入文字。","查看速度和准确率并重复练习。"],
+    caution: "不同语言及测试模式下的速度指标并不能直接比较。"
+  },
+  {
+    slug: "youglish", name: "YouGlish 真人语境发音", category: "learning", url: "https://youglish.com/",
+    description: "搜索词语或短语，听它们在真实视频语境中的发音。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["英语","发音","听力"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "不确定英语单词或句子实际怎么读，希望听真人语境时。",
+    steps: ["输入想听的单词或短语。","选择可用口音或语言。","跟读匹配的视频片段。"],
+    caution: "片段由第三方视频提供，口音和字幕可能有差异，部分内容受限。"
+  },
+  {
+    slug: "forvo", name: "Forvo 真人发音词典", category: "learning", url: "https://forvo.com/",
+    description: "听不同语言的单词由社区用户录制的发音。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["发音","查词","外语"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "学外语时想比较几个不同地区的真实发音。",
+    steps: ["搜索单词并确认语言。","播放可用录音。","对照不同发音和权威词典。"],
+    caution: "录音为社区贡献，质量及口音各异，部分功能需订阅。"
+  },
+  {
+    slug: "xuetangx", name: "学堂在线", category: "learning", url: "https://www.xuetangx.com/",
+    description: "查找大学等机构提供的在线课程，按主题开展自主学习。", pricing: "freemium", account: "通常需账号", language: "中文界面", tags: ["在线课程","大学","自学"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "工作之余想了解大学课程或补充此前不熟悉的知识时。",
+    steps: ["搜索感兴趣的课程。","查看教学大纲与开课说明。","按要求注册报名和学习。"],
+    caution: "课程访问和证书的收费规则随课程安排变化。"
+  },
+  {
+    slug: "weread", name: "微信读书", category: "learning", url: "https://weread.qq.com/",
+    description: "探索出版书籍、书单与在线阅读内容。", pricing: "freemium", account: "通常需账号", language: "中文界面", tags: ["阅读","电子书","书单"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想找到下一本书或在电脑上继续阅读时。",
+    steps: ["搜索书名或浏览分类。","阅读介绍并查看可读章节。","登录后按实际权限阅读。"],
+    caution: "部分书籍或会员服务收费，以版权和当前权益为准。"
+  },
+  {
+    slug: "douban-books", name: "豆瓣读书", category: "learning", url: "https://book.douban.com/",
+    description: "查找图书信息、读者评论和主题书单，帮助挑选阅读内容。", pricing: "free", account: "按功能而定", language: "中文界面", tags: ["书单","书评","图书查询"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "选书、核对版本，或读完一本书想参考其他读者的看法时。",
+    steps: ["搜索书名、作者或 ISBN。","比较不同版本和近期评论。","将值得阅读的书加入自己的书单。"],
+    caution: "评分具有主观性，图书购买、借阅及阅读权限以相应平台为准。"
+  },
+  {
+    slug: "pixabay", name: "Pixabay 素材库", category: "design", url: "https://pixabay.com/",
+    description: "查找公开授权说明的照片、插画、视频和音频素材。", pricing: "freemium", account: "按功能而定", language: "多语言界面", tags: ["照片素材","插画","背景音乐"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "制作贺卡、家庭视频或演示文稿时寻找合适的素材。",
+    steps: ["输入关键词。","选择素材类型并预览。","确认许可与署名要求后下载。"],
+    caution: "授权范围有具体限制，注意肖像、商标和素材再分发条款。"
+  },
+  {
+    slug: "google-fonts", name: "Google Fonts 字体库", category: "design", url: "https://fonts.google.com/",
+    description: "按风格和语言浏览字体，输入文字预览并查阅字体许可。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["字体","文字设计","海报"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "制作海报、请柬或文档时想寻找合适的字体。",
+    steps: ["按语言和风格筛选。","输入自己的预览文字。","查阅字体许可证后下载或使用。"],
+    caution: "不同字体支持的字符及授权范围可能有差异，地区网络可用性也不同。"
+  },
+  {
+    slug: "fotor", name: "Fotor 在线照片编辑", category: "design", url: "https://www.fotor.com.cn/photo-editor-beta/editor/basic", source: "https://www.fotor.com.cn/",
+    description: "用浏览器裁剪、调整或增强照片，并探索多种编辑效果。", pricing: "freemium", account: "按功能而定", language: "中文界面", tags: ["照片编辑","裁剪","老照片"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "想处理旅行照片、简单调整图片或尝试修复旧照片时。",
+    steps: ["打开需要的编辑功能。","上传有权使用的照片。","预览调整结果后选择下载。"],
+    caution: "高级功能可能收费，编辑人像时保护本人及他人的隐私。"
+  },
+  {
+    slug: "tablesgenerator", name: "TablesGenerator 在线表格", category: "office", url: "https://www.tablesgenerator.com/",
+    description: "通过可视化表格输入内容，再导出适合文档的表格格式。", pricing: "free", account: "可直接使用", language: "英文界面", tags: ["表格","Markdown","文档"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "需要把简单清单、课程表或对比表转成可复制的文本格式。",
+    steps: ["创建表格或粘贴单元格。","调整行列及对齐。","选择需要的格式并复制。"],
+    caution: "复杂样式在不同文档系统中可能不完全兼容，导出后检查。"
+  },
+  {
+    slug: "diffchecker", name: "Diffchecker 文本对比", category: "office", url: "https://www.diffchecker.com/",
+    description: "将两个文本版本并排比较，高亮显示修改、增加或删除的部分。", pricing: "freemium", account: "按功能而定", language: "英文界面", tags: ["文本对比","文档","差异"], addedAt: "2026-12-21", addedBatch: 40,
+    use: "修改文章或对照两份说明时快速找出不同内容。",
+    steps: ["将两份允许处理的文本分别粘贴。","开始对比。","查看高亮差异并核对原文。"],
+    caution: "不要向第三方页面提交机密合同、密码或其他敏感内容。"
+  },
   {
     slug: "fast", name: "FAST.com 网络测速", category: "daily", url: "https://fast.com/",
     description: "打开就自动测量网络下载速度，适合排查家里 Wi-Fi 是否变慢。", pricing: "free", account: "可直接使用", language: "多语言界面", tags: ["测速","网速","Wi-Fi"], addedAt: "2026-12-21",
@@ -793,6 +1130,10 @@ export const tools: Tool[] = [
 ];
 
 export const collections = [
+  {"slug":"everyday-files","title":"手机电脑之间轻松传文件","subtitle":"网页互传、文字识别、文件转换","description":"整理常见文件传输与文档处理场景，为家庭及日常办公节约时间。","tone":"blue","mark":"▣","tools":["pairdrop","swisstransfer","onlineocr","cloudconvert","printfriendly"],"steps":["根据文件大小和设备关系选择工具。","核对文件属性及接收方，按提示处理或发送。","下载后确认完整性，并妥善保存原文件。"]},
+  {"slug":"language-practice","title":"每天十分钟语言和打字练习","subtitle":"汉字笔顺、真人发音与键盘训练","description":"将外语学习、中文查字和打字练习变成几分钟就能开始的小习惯。","tone":"mint","mark":"◫","tools":["hanziwu","hivejoint","forvo","youglish","monkeytype","youdao"],"steps":["选择一个词语、汉字或打字目标。","听发音、观察笔顺或者完成一次练习。","记录遇到的问题，第二天继续。"]},
+  {"slug":"creative-five-minutes","title":"不用安装，来一场创意休息","subtitle":"数字沙画、涂鸦、光绘与音乐","description":"五分钟打开一个互动创意网站，随手尝试声音、线条和色彩。","tone":"lavender","mark":"✦","tools":["weavesilk","quickdraw","thisissand","incredibox","chrome-music-lab","virtualpiano"],"steps":["挑选一种自己感兴趣的互动。","尝试一到两种创作方式。","满意时保存作品，按资源许可决定如何分享。"]},
+  {"slug":"global-learning","title":"打开浏览器开始全球公开学习","subtitle":"开放课程、图表和阅读资源","description":"用空闲时间学习一个新主题，了解世界趋势或发现值得阅读的书。","tone":"peach","mark":"☀","tools":["mit-ocw","openlearn","classcentral","xuetangx","ourworldindata","weread","douban-books"],"steps":["选一个具体主题，列出一个学习目标。","比较课程或文章的难度与时间要求。","记录学习材料和疑问，逐步深入。"]},
   {"slug":"web-troubleshooting","title":"网络卡顿、网站打不开怎么办？","subtitle":"测速、故障检测与实用计时","description":"用简单工具判断网速并检查常见网站是否正在发生服务故障。","tone":"blue","mark":"⌁","tools":["fast","downtest","stopwatch","cloudconvert","weather-cn"],"steps":["先在当前网络测量网速。","检查打不开的网站有无服务故障。","换一个网络或设备复核并查看官方公告。"]},
   {"slug":"museum-at-home","title":"足不出户逛博物馆","subtitle":"故宫、敦煌、世界艺术与文化","description":"用一台电脑或手机欣赏建筑、壁画和不同文明的数字藏品。","tone":"peach","mark":"◈","tools":["panorama-palace","dunhuang","google-arts","science-museum","atlasobscura"],"steps":["选择一个喜欢的文化主题。","打开展馆或全景场景慢慢观看。","收藏有兴趣的藏品并了解来源。"]},
   {"slug":"family-science","title":"和孩子一起探索科学","subtitle":"互动实验、宇宙、动物直播","description":"把抽象的科学知识变成可观看和可操作的体验。","tone":"mint","mark":"✦","tools":["science-museum","phet","geogebra","stellarium","nasa-apod","explore-live"],"steps":["挑一个感兴趣的科学问题。","一起观察或改变一个实验条件。","通过官方资源理解结果并讨论。"]},
